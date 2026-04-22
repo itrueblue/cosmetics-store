@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA | Mỹ Phẩm Cao Cấp</title>
+    <meta name="description" content="AURA Cosmetic - Nâng niu vẻ đẹp Việt với các dòng sản phẩm dưỡng da và trang điểm cao cấp.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">AURA</a>
+            <ul class="nav-links">
+                <li><a href="#home">Trang chủ</a></li>
+                <li><a href="#collection">Bộ sưu tập</a></li>
+                <li><a href="#about">Về chúng tôi</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button aria-label="Tìm kiếm">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </button>
+                <button aria-label="Giỏ hàng">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                </button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Mở menu" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul>
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#collection">Bộ sưu tập</a></li>
+            <li><a href="#about">Về chúng tôi</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-image-container">
+            <img class="hero-img" src="./assets/images/hero_banner_1776738430191.png" alt="AURA Cosmetics Banner">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text-box">
+                <p class="subtitle fade-in-up">BỘ SƯU TẬP MỚI</p>
+                <h1 class="fade-in-up delay-1">Vẻ đẹp thuần khiết<br>vang bóng thời gian</h1>
+                <p class="description fade-in-up delay-2">Khám phá dòng sản phẩm chăm sóc da độc quyền với các tinh chất thiên nhiên quý giá nhất.</p>
+                <a href="#collection" class="btn btn-primary fade-in-up delay-3">Khám Phá Ngay</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Collection -->
+    <section id="collection" class="collection section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="eyebrow">Tinh Hoa Naturals</span>
+                <h2>Sản Phẩm Nổi Bật</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card reveal">
+                    <div class="product-img-wrapper">
+                        <img src="./assets/images/product_serum_1776738509764.png" alt="Botanical Glow Serum" loading="lazy">
+                        <div class="hover-overlay">
+                            <button class="btn btn-secondary">Thêm Vào Giỏ</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Botanical Glow Serum</h3>
+                        <p class="type">Huyết thanh phục hồi</p>
+                        <p class="price">1,250,000 ₫</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal delay-1">
+                    <div class="product-img-wrapper">
+                        <img src="./assets/images/product_cream_1776738542281.png" alt="Renewal Night Cream" loading="lazy">
+                        <div class="hover-overlay">
+                            <button class="btn btn-secondary">Thêm Vào Giỏ</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Renewal Night Cream</h3>
+                        <p class="type">Kem dưỡng ban đêm</p>
+                        <p class="price">1,890,000 ₫</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal delay-2">
+                    <div class="product-img-wrapper">
+                        <img src="./assets/images/product_lipstick_1776738568167.png" alt="Velvet Matte Lipstick" loading="lazy">
+                        <div class="hover-overlay">
+                            <button class="btn btn-secondary">Thêm Vào Giỏ</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Velvet Matte Lipstick</h3>
+                        <p class="type">Son thỏi lì cao cấp</p>
+                        <p class="price">850,000 ₫</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner / Quotes -->
+    <section class="quote-section">
+        <div class="container hover-scale">
+            <h2 class="quote-text reveal">"Mỗi phụ nữ đều là một tuyệt tác nghệ thuật. AURA chỉ đơn giản là ánh sáng làm rạng rỡ thêm tuyệt tác đó."</h2>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-image reveal">
+                <!-- Using one of the generated images again or a placeholder concept -->
+                <div class="image-frame">
+                    <img src="./assets/images/product_serum_1776738509764.png" alt="Brand Story">
+                </div>
+            </div>
+            <div class="about-text reveal delay-1">
+                <span class="eyebrow">Câu Chuyện Thương Hiệu</span>
+                <h2>Đánh thức hào quang<br>từ bên trong</h2>
+                <p>Khởi nguồn từ khao khát tôn vinh nét đẹp nguyên bản, AURA kết hợp sự đột phá của khoa học tiên tiến và những tinh chất quý giá nhất từ tự nhiên. Quá trình chọn lọc và chưng cất tỉ mỉ tạo nên những dòng sản phẩm mang tính cách mạng cho làn da phụ nữ Á Đông.</p>
+                <p>Chúng tôi tin rằng, vẻ đẹp đích thực không phải là che giấu, mà là nuôi dưỡng sự rạng rỡ từ sâu thẳm.</p>
+                <a href="#" class="btn btn-outline mt-3">Tìm Hiểu Thêm</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>AURA</h2>
+                    <p>Khơi dậy vẻ đẹp vượt thời gian với các sản phẩm được chế tác hoàn toàn từ nghệ thuật và khoa học.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Cửa Hàng</h4>
+                    <ul>
+                        <li><a href="#">Chăm sóc da</a></li>
+                        <li><a href="#">Trang điểm</a></li>
+                        <li><a href="#">Nước hoa</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Hỗ Trợ</h4>
+                    <ul>
+                        <li><a href="#">Vận chuyển & Giao nhận</a></li>
+                        <li><a href="#">Chính sách đổi trả</a></li>
+                        <li><a href="#">Chăm sóc khách hàng</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Đăng Ký Bản Tin</h4>
+                    <p>Nhận thông tin ưu đãi và BST mới nhất.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Nhập email của bạn..." required>
+                        <button type="submit" aria-label="Đăng ký">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AURA Cosmetics. Tất cả các quyền được bảo lưu.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">IG</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Tiktok">TK</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
